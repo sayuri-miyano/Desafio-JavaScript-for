@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafio JavaScript for</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Limelight&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+<div class="container">
+    <h1>Gerenciador de Estoque</h1>
+
+    <div class="input-group">
+        <input type="text" id="searchInput" placeholder="Digite o nome do produto...">
+        <button onclick="searchProduct()">Pesquisar</button>
+    </div>
+
+    <p id="result"></p>
+
+    <hr>
+
+    <h2>Adicionar Produto</h2>
+    <div class="input-group">
+        <input type="text" id="addName" placeholder="Nome do produto">
+        <input type="number" id="addQty" placeholder="Quantidade">
+        <button onclick="addProduct()">Adicionar</button>
+    </div>
+
+    <h2>Atualizar Estoque</h2>
+    <div class="input-group">
+        <input type="text" id="updateName" placeholder="Nome">
+        <input type="number" id="updateQty" placeholder="Nova quantidade">
+        <button onclick="updateProduct()">Atualizar</button>
+    </div>
+
+    <h2>Excluir Produto</h2>
+    <div class="input-group">
+        <input type="text" id="deleteName" placeholder="Nome">
+        <button onclick="deleteProduct()">Excluir</button>
+    </div>
+
+    <hr>
+    <button class="sort-btn" onclick="sortProducts()">Ordenar por Nome</button>
+
+    <h2>Lista Completa</h2>
+    <ul id="productList"></ul>
+</div>
+</body>
+<script src="./script.js"></script>
+
+</html>
